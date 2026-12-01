@@ -39,7 +39,14 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O MoviCare precisa acessar sua localização para compartilhá-la com seu contato de confiança."
+        }
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,

@@ -1,3 +1,4 @@
+
 import { View, Text, StyleSheet } from "react-native";
 import Botao from "../src/components/Botao";
 import { useRouter } from "expo-router";
@@ -8,7 +9,7 @@ export default function Index() {
 
   return (
     <View style={styles.container}>
-      
+
       <Text style={styles.titulo}>MoviCare</Text>
 
       <Text style={styles.subtitulo}>
@@ -25,6 +26,11 @@ export default function Index() {
         onPress={() => router.push("/biblia")}
       />
 
+      <Botao
+        titulo="🛡️ Central de Segurança"
+        onPress={() => router.push("/modal")}
+      />
+
     </View>
   );
 }
@@ -37,12 +43,14 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: 20,
   },
+
   titulo: {
     color: cores.texto,
     fontSize: 32,
     marginBottom: 10,
     fontWeight: "bold",
   },
+
   subtitulo: {
     color: cores.texto,
     fontSize: 16,
