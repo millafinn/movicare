@@ -8,10 +8,8 @@ export default function Layout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-
         tabBarActiveTintColor: cores.primario,
         tabBarInactiveTintColor: "#94A3B8",
-
         tabBarStyle: {
           backgroundColor: cores.card,
           borderTopColor: "#1F2937",
@@ -20,7 +18,6 @@ export default function Layout() {
           paddingBottom: 8,
           paddingTop: 8,
         },
-
         tabBarLabelStyle: {
           fontSize: 11,
           fontWeight: "600",
@@ -32,11 +29,7 @@ export default function Layout() {
         options={{
           title: "Início",
           tabBarIcon: ({ color, size }) => (
-            <Ionicons
-              name="home-outline"
-              size={size}
-              color={color}
-            />
+            <Ionicons name="home-outline" size={size} color={color} />
           ),
         }}
       />
@@ -46,11 +39,7 @@ export default function Layout() {
         options={{
           title: "Exercícios",
           tabBarIcon: ({ color, size }) => (
-            <Ionicons
-              name="fitness-outline"
-              size={size}
-              color={color}
-            />
+            <Ionicons name="fitness-outline" size={size} color={color} />
           ),
         }}
       />
@@ -60,11 +49,17 @@ export default function Layout() {
         options={{
           title: "Bíblia",
           tabBarIcon: ({ color, size }) => (
-            <Ionicons
-              name="book-outline"
-              size={size}
-              color={color}
-            />
+            <Ionicons name="book-outline" size={size} color={color} />
+          ),
+        }}
+      />
+
+      <Tabs.Screen
+        name="musica"
+        options={{
+          title: "Música",
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="musical-notes-outline" size={size} color={color} />
           ),
         }}
       />
@@ -78,6 +73,13 @@ export default function Layout() {
 
       <Tabs.Screen
         name="modal"
+        options={{
+          href: null,
+        }}
+      />
+
+      <Tabs.Screen
+        name="(tabs)"
         options={{
           href: null,
         }}
